@@ -1,0 +1,187 @@
+Vasu Mahajan | AI research and software engineering
+New Delhi, India
+Available for a two-month research or software internship starting May 2027.
+vasumahajan343@gmail.com
+vasumahajan_ep24b08_053@dtu.ac.in
+https://vasu-m007.github.io/
+https://vasu-m007.github.io/vasu-mahajan-resume.pdf
+https://github.com/Vasu-M007
+https://www.linkedin.com/in/vasu-mahajan-08303030b/
+
+ABOUT ME
+https://vasu-m007.github.io/education.html
+I’m Vasu Mahajan, an Engineering Physics student in New Delhi. I build software and study where AI systems make mistakes.
+
+Education
+B.Tech in Engineering Physics
+Delhi Technological University (DTU) (https://www.dtu.ac.in/), New Delhi, India
+Graduation
+Expected May 2028
+CGPA
+8.09 out of 10
+
+Research interests
+My first university society was UAS-DTU, the drone team. On our rescue rover (https://vasu-m007.github.io/projects.html#motor-alertness) project, I worked on a question that still interests me. How can software spot a tiny leg twitch when other people are moving in the same scene?
+Today I study how AI combines pictures and words. My co-authors and I test what happens when a scene changes or when a misleading statement contradicts what’s in an image.
+At AirDawg Labs (https://vasu-m007.github.io/experience.html#airdawg), I design tests for AI agents, programs that can take several steps to complete a task. I’m especially interested in telling a model error apart from a flaw in the test.
+Explore my research (https://vasu-m007.github.io/papers.html)
+Browse projects (https://vasu-m007.github.io/projects.html)
+
+Skills and awards
+Software and machine learning
+I work in Python and C++, using PyTorch for model training, OpenCV for image processing and Docker for reproducible tests.
+
+Team competitions
+My teams have competed in robotics, machine learning and software development, from the DARPA Triage Challenge to the Adobe University Hackathon.
+
+EXPERIENCE
+https://vasu-m007.github.io/experience.html
+At AirDawg Labs, I test how AI solves problems. At UAS-DTU, I built software that helped a rescue rover detect limb twitches.
+
+July 2026 – Present · Remote
+
+AirDawg Labs
+AI System Evaluation Intern
+When an AI agent fails a task, I investigate what went wrong. Sometimes the mistake is in the test itself.
+• I built 20+ accepted tasks for Terminal-Bench and TB-Science, each with an automated grader running in its own Docker environment.
+• I ran 250+ evaluations of GPT-5.6 and GPT-6.1 agents, separating reasoning errors from unclear instructions and infrastructure failures.
+• In seven science tasks, agents worked backwards from observations to their causes, using earthquake data, satellite radar and gamma-ray measurements. They passed 16 of 44 attempts.
+How I found a problem with the tests
+I reran the reference solutions with fresh sets of generated inputs. They passed only 2 of 16 runs. That check exposed two faulty data generators that a single successful run had missed.
+
+September 2024 – October 2025 · On site
+
+UAS-DTU
+Machine Learning and Deep Learning Research Team Member
+For the DARPA Triage Challenge, our team built a rover to locate casualties and report their condition to responders in a simulated mass-casualty incident.
+I calibrated the rover’s LiDAR and camera so the software could identify the nearest casualty. I then tracked pixels on that person to classify the video as “twitch” or “no twitch”. I also supported a version that used a RealSense depth camera.
+The team combined this result with other observations, including eye movement, in the report for responders.
+Our team received the $150,000 second prize among self-funded teams in the systems competition at the 2025 DARPA Triage Challenge, Event 2 in Georgia, USA.
+Leg twitch demo (https://vasu-m007.github.io/projects.html#motor-alertness)
+Official DARPA results (https://www.darpa.mil/news/2025/dart-msai-triumph-darpa-triage-challenge)
+
+RESEARCH
+https://vasu-m007.github.io/papers.html
+I study how AI interprets images and why it sometimes ignores what it sees. I’m first author on two journal submissions and co-author of a poster accepted at the NeurIPS 2026 New in ML Workshop.
+
+First author · Submitted to Pattern Recognition Letters · December 2026
+
+Can AI track a changing scene?
+We gave four models a grid of coloured tiles and a list of swaps. After five swaps, the best model got 13.5% right. Random guessing would get about 11%.
+The models often reported what had been in a square at the start. When we hid that original entry from the model, many of these errors disappeared.
+We traced the source of the answer by blocking information and swapping internal signals between examples. These methods are called attention knockout and activation patching.
+We specified 94 tests before collecting data. Of these, 77 met the criteria and all 77 held up after correcting for multiple comparisons.
+Re-addressing original states: How vision-language models answer about scenes that changed
+Vasu Mahajan, Saarthak Gupta, Vedant Krish Shanker and Arjun Kumar Tomar
+An earlier version was accepted at the WACV 2027 LVR Workshop and withdrawn before publication.
+Code and data (https://github.com/Vasu-M007/prl-submission-2026)
+
+First author · Submitted to Pattern Recognition Letters · December 2026
+
+Does blur make AI more likely to believe a false claim?
+We tested models on images they had already described correctly. After a misleading hint, one model kept 80% of its correct answers on clear images and only 45% on slightly blurred ones.
+We inserted an incorrect first sentence into the reasoning of 18 model configurations across six model families. In 17 configurations, blur made it harder to recover from the misleading sentence.
+Asking the model to check the picture again improved results in 14 of those 17 configurations, by up to 51 percentage points.
+Look Again or Give In: How Image Blur Undermines VLMs’ Recovery from False Reasoning
+Vasu Mahajan, Saarthak Gupta, Vedant Krish Shanker and Arjun Kumar Tomar
+An earlier version, led by Vedant Krish Shanker, was accepted at the WACV 2027 LVR Workshop and withdrawn before publication.
+Photo source · What’sUp dataset (https://github.com/amitakamath/whatsup_vlms)
+
+Second author · NeurIPS 2026 New in ML Workshop · Accepted poster, non-archival
+
+Can we predict how much a pattern will disrupt an AI edit?
+Adding an almost invisible pattern to a photo can change how an AI editor handles it. We developed a score to predict which pattern would change the output more, even before we knew which editor would be used.
+We tested nine methods on 20 photos, using one reference editor and five unseen editors. The relationship was strong on three editors, weak or absent on two and reversed on one.
+Our score uses CLIP, a model that represents images numerically. We measured how closely our predicted rankings matched the observed ones. Spearman’s correlation was 0.87 on new prompts and 0.64 on unseen models.
+At first, patterns that worked well on one editor appeared less effective on others. When we removed a division step in the calculation, the apparent trade-off disappeared.
+Predicting Protection Strength for Diffusion-Based Image Editing Without the Attacker’s Model
+Saarthak Gupta, Vasu Mahajan, Arjun Kumar Tomar and Vedant Krish Shanker
+Read the paper (PDF) (https://vasu-m007.github.io/papers/predicting-protection-strength.pdf)
+
+PROJECTS
+https://vasu-m007.github.io/projects.html
+I built a limb twitch detector for a rescue rover, an English-to-French translator and a website auditor.
+
+Computer vision · UAS-DTU · DARPA Triage Challenge
+
+Detecting limb twitches in mass-casualty triage
+In a simulated mass-casualty scene, several people can appear in the same camera frame. I built the rover’s motor alertness system to detect a subtle limb twitch in the nearest casualty while ignoring movement elsewhere.
+• Find the nearest casualty. I aligned the rover’s LiDAR distance measurements with its camera images. I used YOLOv8-seg to outline each person and ByteTrack to follow them across frames, then compared their distances from the rover.
+• Track pixels on that person. I used AllTracker to follow points from frame to frame. I kept only the paths that started inside the selected person’s outline.
+• Classify the clip. I measured how far each point travelled. If more than 10 points crossed the movement threshold, the classifier labelled the clip “twitch”. Otherwise, it labelled it “no twitch”.
+How well did it distinguish the two cases?
+I tracked 18,144 pixel paths across 14 staged clips. In each of 10 test rounds, I set aside entire clips so the classifier was tested on footage it had never seen.
+The pixel movement rule correctly identified all 10 clips with a leg twitch and all 4 without one. A neural network (LSTM) flagged a twitch in every clip, including all four without one.
+These results cover the staged recordings only. Performance in real emergencies remains unknown.
+Built with Saarthak Gupta and the UAS-DTU team.
+Rover code (https://github.com/SaarthakG-Dtu/DARPA_TRIAGE_CHALLENGE)
+My team role (https://vasu-m007.github.io/experience.html#uas-dtu)
+
+Machine learning · Python and PyTorch
+
+An English-to-French translator from scratch
+I built a Transformer, the type of neural network behind many language models, to understand how it connects words across languages.
+I trained a model with 56.4 million parameters on about 26,000 English and French sentence pairs. The model reads an English sentence and generates the French words one at a time.
+Following the paper Attention Is All You Need, I implemented multi-head attention, positional encoding and the encoder and decoder in PyTorch. I also wrote a byte-pair tokenizer to split text into smaller units.
+What the example shows
+In French, “brown dog” becomes “chien brun”. Even with the word order reversed, the model puts most of the attention for “brun” on “brown”. The weights describe this example at one layer, so they can’t establish overall translation quality.
+Transformer code (https://github.com/Vasu-M007/VanillaTransformer)
+
+Software engineering · Adobe University Hackathon 2026
+
+AI search visibility auditor
+I built a tool that finds obstacles to AI search, such as blocked crawlers or missing information about who owns a page.
+The tool saves a copy of up to 40 pages per site. Eight automated routines run 60 checks on that copy in about a minute, including checks for invalid structured data (JSON-LD).
+Checking the findings
+Across 67 live websites, an independent recheck confirmed 97% of 297 automatically verifiable findings. I identified and fixed more than 15 types of false alarms. These checks measure whether the reported issues are real. Search rankings were outside the test.
+I proposed the project and wrote the scripts and implementation. I worked with Vedant Krish Shanker and Saarthak Gupta.
+Auditor code (https://github.com/VedantK750/adobe-agent-skill-marketplace)
+
+TECHNICAL SKILLS
+https://vasu-m007.github.io/skills.html
+Tools I use to build software, train models and test how well they work.
+
+Software engineering
+Python
+I wrote a website auditor (https://vasu-m007.github.io/projects.html#auditor) that checks up to 40 pages per site for problems that affect AI search.
+Docker, Linux and Git
+I isolated automated graders for 20+ benchmark tasks (https://vasu-m007.github.io/experience.html#airdawg) so each submission could run in a consistent environment.
+C++, data structures and algorithms
+I’ve solved 400+ coding problems (https://vasu-m007.github.io/achievements.html#coding) across platforms, including 250+ on LeetCode.
+
+Machine learning
+PyTorch, torchvision and scikit-learn
+I implemented and trained an English-to-French Transformer (https://vasu-m007.github.io/projects.html#transformer) with 56.4 million parameters in PyTorch.
+OpenCV, Open3D, YOLOv8 and Albumentations
+For the rescue rover (https://vasu-m007.github.io/projects.html#motor-alertness), I aligned LiDAR measurements with camera images and tracked pixel movement to detect limb twitches.
+NumPy, Pandas and Matplotlib
+I use these for data analysis and visualisation, including analysis of how AI tracks changes in images (https://vasu-m007.github.io/papers.html#changing-scenes).
+
+AI evaluation
+Testing AI agents
+I designed scientific problems, ran 250+ agent evaluations (https://vasu-m007.github.io/experience.html#airdawg) and checked test reliability across different inputs.
+Vision-language and generative models
+I study why AI accepts false claims about images (https://vasu-m007.github.io/papers.html#false-claims) and how to predict whether image protection works (https://vasu-m007.github.io/papers.html#photo-protection).
+
+ACHIEVEMENTS
+https://vasu-m007.github.io/achievements.html
+Team results in robotics, machine learning and software, plus my individual programming milestones.
+
+Team results
+DARPA Triage Challenge · 2025
+UAS-DTU received the $150,000 second prize among self-funded teams in the Event 2 systems competition. I built the rover’s software for detecting limb twitches during mass-casualty triage.
+Official results (https://www.darpa.mil/news/2025/dart-msai-triumph-darpa-triage-challenge)
+My contribution (https://vasu-m007.github.io/projects.html#motor-alertness)
+
+Amazon ML Challenge · 2026
+Our team ranked 37th out of more than 32,000 registered teams.
+
+Adobe University Hackathon · 2026
+Our team reached the top 45 out of more than 100,000 teams. We built an auditor that spots issues that can keep websites out of AI search results.
+
+Individual results
+Flipkart GRiD 8.0
+I qualified for the semifinals as one of the top 1,000 candidates from over 165,728 registrations nationwide.
+
+Competitive programming
+I’ve solved 400+ coding problems across platforms, including 250+ on LeetCode.
