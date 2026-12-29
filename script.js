@@ -1,4 +1,4 @@
-// Every figure on this page is complete without this file. It only lets visitors play with them.
+// Every figure on these pages is complete without this file. It only lets visitors play with them.
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const $ = (s, el = document) => el.querySelector(s);
@@ -15,7 +15,7 @@ const onView = (el, run) => {
 };
 
 // A changing scene: five swaps, then the answer.
-{
+if ($('.swaps')) {
   const stage = $('.swaps'), grid = $('.grid', stage), button = $('button', stage), note = $('.note', stage);
   const swaps = grid.dataset.swaps.split(';').map((s) => s.split(',').map(Number)), tiles = all('i', grid), ask = note.textContent;
   const put = (t, cell) => { tiles[t].style.setProperty('--c', cell % 3); tiles[t].style.setProperty('--r', Math.floor(cell / 3)); };
@@ -37,7 +37,7 @@ const onView = (el, run) => {
 }
 
 // A clear or a blurred photo: what the AI wrote about each.
-{
+if ($('.photo')) {
   const stage = $('.photo'), buttons = all('button', stage);
   const show = (which) => { stage.dataset.show = which; buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.value === which))); };
   buttons.forEach((b) => b.addEventListener('click', () => show(b.value)));
@@ -45,7 +45,7 @@ const onView = (el, run) => {
 }
 
 // Recorded movement of the tracked dots, at the speed it was filmed.
-{
+if ($('.motion')) {
   const stage = $('.motion'), path = $('.move', stage), button = $('button', stage), frames = JSON.parse($('#motion').textContent), rest = path.getAttribute('d');
   const draw = (f) => { let d = ''; for (let i = 0; i < f.length; i += 2) d += `M${f[i].toFixed(1)} ${f[i + 1].toFixed(1)}h0`; path.setAttribute('d', d); };
   const play = () => {
@@ -62,7 +62,7 @@ const onView = (el, run) => {
 }
 
 // Which English words the translator read for each French word.
-{
+if ($('.words')) {
   const stage = $('.words'), en = all('.en span', stage), fr = all('.fr button', stage);
   const pick = (b) => {
     fr.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
